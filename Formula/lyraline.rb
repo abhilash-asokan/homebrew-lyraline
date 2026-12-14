@@ -1,7 +1,6 @@
 class Lyraline < Formula
   desc "Anime/cyber Powerline prompt, splash screen and RPG HUD for your terminal"
   homepage "https://github.com/abhilash-asokan/lyraline"
-  version "0.3.0"
   license "MIT"
 
   on_macos do
