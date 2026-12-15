@@ -5,23 +5,23 @@ class Lyraline < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/abhilash-asokan/lyraline/releases/download/v0.3.1/lyraline-aarch64-apple-darwin.tar.gz"
-      sha256 "12282303372ab9bef28a912330cc55a8abb6989821a82fb44f6a178720e050ae"
+      url "https://github.com/abhilash-asokan/lyraline/releases/download/v0.3.2/lyraline-aarch64-apple-darwin.tar.gz"
+      sha256 "d99924d69a6b7521bb49827bbb839abdf71c2bf2b2743216705a031a3557ed77"
     end
     on_intel do
-      url "https://github.com/abhilash-asokan/lyraline/releases/download/v0.3.1/lyraline-x86_64-apple-darwin.tar.gz"
-      sha256 "ce937759a3a68aa5583675d8d8d6998bef8065cec4b3aeb9ac94cef334da065f"
+      url "https://github.com/abhilash-asokan/lyraline/releases/download/v0.3.2/lyraline-x86_64-apple-darwin.tar.gz"
+      sha256 "3f1e54c734557ba5db538e744113648af1ce9fd2d9b707676dec98231652b8fd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/abhilash-asokan/lyraline/releases/download/v0.3.1/lyraline-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3836ecd5516f0d6d19e03dd914be5832eca73c6c03276d92e305a8ace976cfa7"
+      url "https://github.com/abhilash-asokan/lyraline/releases/download/v0.3.2/lyraline-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a4e6ecb6291667a9ce8f34b02aff048dcf07eb01728c1928da1ba234340d7816"
     end
     on_intel do
-      url "https://github.com/abhilash-asokan/lyraline/releases/download/v0.3.1/lyraline-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7335b3734b751231c4c08de378272767cb6106ffcfd8c70c9b334ccc2f97a114"
+      url "https://github.com/abhilash-asokan/lyraline/releases/download/v0.3.2/lyraline-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "006f211732bf3f91f1e570f33baa7bec3410021791885bf8858a1ac9f7ee26ee"
     end
   end
 
